@@ -1,0 +1,15 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image
+result: picture, for the clip above
+
+---
+
+The same steam locomotive cab on the same night, photographed for a film, with NOBODY in it. Remove the man completely, including his coat, his glove and his breath, and show what was behind him.
+
+CAMERA: just outside the big open side window of the cab, at eye height, looking straight in through the window, 40mm lens. The black riveted iron window frame, with frost and snow on its ledge, runs along the bottom edge and up the left and right edges of the picture. The middle of the picture is empty space where a driver will stand.
+
+INSIDE, out of focus: the round firebox door on the left glowing deep orange, copper and brass pipes, valves and pressure gauges with no readable numbers, soot-black iron walls, orange firelight on every edge. On the right, through the front opening of the cab, a strip of the night: the boiler, cold blue moonlight, steam and driving snow.
+
+LIGHT: deep night, underexposed. Warm orange fire from the left, cold blue moon from the right. 35mm anamorphic film, shallow focus, fine grain, real soot, frost and worn paint.
+
+No people, no hands, no clothes, no reflections of people. No text, no numbers, no logos, no black bars.

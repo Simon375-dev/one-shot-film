@@ -1,0 +1,27 @@
+model: seedance_2_6  mode: video_edit  length: 6 s  size: 720p
+attached, in this order: video, image, image
+result: failed: a picture that matched a moment in the clip became a frozen frame
+
+---
+
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The camera path and its speed at every moment, the framing, the length of the slow motion, the position and movement of every large thing, the train, the falling bridge, the snow cloud, the moon. It is one continuous camera move from the first frame to the last. The camera never jumps and never holds still.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. Iron beams are straight, heavy and riveted, with rust, frost and torn ends. Ice is clear and sharp edged. The carriages are dark red with thin gold lining, black roofs with snow and warm lit windows with frames. The falling bridge is made of separate beams and lattice that bend, snap and drop. The snow cloud is thick, soft and lit by the moon.
+@image1 and @image2 are photographs from the same film. Use them only for materials, light and colour. Do not copy their framing and do not hold on them.
+
+[TIMING]
+0 to 1.5 seconds: slow motion while the camera keeps gliding past the big girder. 1.5 seconds: full speed. 1.5 to 3.3: one fast swing down and round under the bridge, its legs rushing past close to the lens. 3.3 to 6: flying beside the bridge, looking back at the train and the collapse behind it.
+
+[VISUAL STYLE]
+35mm anamorphic film at night, cold blue moonlight, warm light only from the train. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+Slow motion: a low hum, ticking ice, one long iron groan. Then full sound at once: the train roaring overhead, iron snapping, deep booms from the gorge, wind. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no squiggles, no outlines on the iron. No computer game look, no plastic. No fire, no explosion. No second train, no second moon. No people, no text, no logos, no black bars.

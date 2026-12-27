@@ -1,0 +1,28 @@
+model: happy_wan_prime  mode: video_edit  length: 3 s  size: 480p
+attached, in this order: video, image, image
+result: failed: the camera stands outside the cab, behind the window
+
+---
+
+[GOAL]
+Keep this man exactly as he is and put him in the cab of a steam train at night, at the open window, while the bridge behind his train is collapsing.
+
+[KEEP, UNCHANGED]
+The man in the video: the same face, the same bone structure, dark brown eyes, eyebrows, nose, lips, short black beard and moustache, the same dark slicked-back hair tied behind his head, the same skin tone, the same age, the same head size and position in the frame. He must be recognisable to his own family. Do not beautify, do not slim, do not change his ethnicity, do not give him a hat.
+
+[PERFORMANCE]
+0 to 0.8 seconds: he looks straight past the camera, back along his train, exactly as in the video. 0.8 to 2.0 seconds: he sees it coming. His eyes widen a little and follow something large moving behind the camera, his breath stops. 2.0 seconds to the end: his jaw sets and his brow comes down, he has decided. Small, real, held back. No words.
+
+[CHANGE]
+The room becomes the cab of @image1: black riveted iron, brass and copper pipes, the glowing firebox on the left, the moonlit boiler and driving snow on the right. It is behind him and out of focus. The iron window frame with frost on it stays at the edges of the picture.
+His sweater becomes the heavy worn dark wool coat of @image2 with the dark shirt under it, worn naturally on his shoulders. The small microphone on his chest is gone.
+A little soot on one cheek and his forehead, a light sweat on his skin, a few loose strands of his hair moving in the wind. His breath shows faintly in the cold.
+
+[LIGHT]
+Deep night. Orange firelight from the left moves and flickers on that side of his face. Cold blue moonlight on the other side. Both eyes stay readable, with a small orange reflection in them.
+
+[STYLE]
+35mm anamorphic film, 50mm lens, shallow focus, fine grain, real skin texture and pores. The camera stays where it is, with the small fast shake of a train at full speed. Snowflakes and a few sparks cross in front of the lens.
+
+[EXCLUSIONS]
+No other person. No hat, no goggles, no gloves, no hands. No microphone. No text, no logos, no black bars. No cuts.

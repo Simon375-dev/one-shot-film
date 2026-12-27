@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its cliff, river ice, snow, light, film stock and colour exactly.
+
+WHAT IS THERE: night, deep winter. We look almost straight down from the broken cliff edge. Two bent, snapped steel rails stick out from the right into empty air, near us. Ninety-five metres below them, small with distance, lies the wreck of a giant iron railway viaduct: a long tangled heap of twisted lattice girders, broken piers and beams spread across the frozen river on the left, with one last pier frame still toppling. The river ice around it is shattered into plates, black water in the cracks. The cliff face drops away on the right, dark raw rock with icicles and torn snow. Thin snow dust still drifts between us and the river.
+
+LIGHT: only cold blue moonlight. Vertigo, silence, huge depth: the wreck must look tiny and far below. Fine film grain, deep detailed blacks.
+
+No train, no carriage and no people down there. No round white balls. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

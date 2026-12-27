@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its train, snow, light, film stock and colour exactly.
+
+WHAT IS THERE: night, deep winter. We fly beside and below a very high riveted iron lattice viaduct, looking back along it. The old steam train, dark red carriages with rows of warm lit windows, races along the top towards us and to the upper right. Right behind its last carriage, on the left, the viaduct is collapsing: the deck and the lattice piers fold and pour down into the gorge in a cascade of iron, and a towering cloud of snow dust boils up from below, lit by the moon. The bridge under the train is still standing. The piers nearest us are smeared by speed. Behind, the dark cliff wall of the gorge with snowy ledges, pines on the rim, broken cloud and moonlight at the upper left.
+
+LIGHT: cold blue moonlight, the dust cloud pale and luminous. Warm light only from the windows, falling through the deck onto the ironwork. Immense scale, real weight, rust, rivets, frost. Fine film grain, deep detailed blacks.
+
+No fire, no explosion. No people visible. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

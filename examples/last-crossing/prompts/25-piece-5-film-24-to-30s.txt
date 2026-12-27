@@ -1,0 +1,27 @@
+model: seedance_2_6  mode: video_edit  length: 6 s  size: 720p
+attached, in this order: video, image
+result: used
+
+---
+
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The first frame, the last frame, the camera path and its speed at every moment, the framing, the position and movement of every large thing, the bent rails, the wreck far below, the standing train, the snow, the trees, and the colours and brightness of the picture. It is one continuous camera move from the first frame to the last. It never jumps. It only slows down and comes to rest in the last second, and even then snow and steam keep moving.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. The wreck is a real heap of broken riveted iron on cracked river ice, tiny and far below. The rails are bent steel with snow on them. The carriages are dark red with thin gold lining, black roofs with patchy snow and warm lit windows with frames, a red tail lamp on the last one, scratched iron at its rear end. Steam rises softly. Snow lies on everything.
+@image1 is a photograph from the same film. Use it only for materials, never as a frame.
+
+[TIMING]
+0 to 0.6 seconds: white snow dust covers everything. 0.6 to 2.3: it clears and we look straight down past two bent rails to the wreck on the ice, 95 metres below. 2.3 to 6: we turn away from the edge and find the train standing safe in the snow, windows lit, tail lamp red. The camera slows and rests.
+
+[VISUAL STYLE]
+35mm anamorphic film at night, cold blue moonlight, warm light only from the windows and the tail lamp. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+The rush of snow dies away. Wind over the gorge, one last beam falling far below with a long echo, ice cracking. Then quiet: steam hissing softly, iron ticking as it cools, wind in the trees. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no squiggles, no outlines on the iron. No computer game look, no plastic. No fire, no explosion. No second train, no second moon. No people, no letters, no numbers, no text, no logos, no black bars.

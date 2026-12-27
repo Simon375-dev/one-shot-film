@@ -1,0 +1,21 @@
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The first frame, the last frame, the camera path and its speed at every moment, the framing, the position and movement of every large thing, and the colours and brightness of the picture. It is one continuous camera move from the first frame to the last. The camera is moving in every single frame. It never jumps and never holds still.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. <each big thing: what it is made of, what lies on it, what it looks like close up>
+@image1 is a photograph from the same film. Use it only for materials, never as a frame.
+
+[TIMING]
+0 to <s> seconds: <what happens>. <s> to <s>: <what happens>. <s> to 6: <what happens, and what the last frame looks like>.
+
+[VISUAL STYLE]
+35mm film, <the light>. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+<the sounds, in the order they come>. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no outlines. No computer game look, no plastic. No text, no logos, no black bars. <careful: "no people" also takes away the people you want in the background>

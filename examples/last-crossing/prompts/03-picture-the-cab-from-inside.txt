@@ -1,0 +1,21 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+A real photograph of the INSIDE of a steam locomotive cab at night, with NOBODY in it. The first picture is a grey 3D layout: use it only for the camera position, the lens and where things are. Remove its man completely and show the cab behind him. The second picture is only for the real materials: soot-black riveted iron, brass and copper pipes, worn paint, deep orange firelight, fine film grain.
+
+CAMERA: we stand inside the cab with the driver, at eye height, 50mm lens. The middle of the picture is empty floor space where the driver will stand, inside the cab, with the cab around him on every side.
+
+LEFT THIRD: the cab's open side window in the far wall, seen from inside. A plain iron window opening with a worn brass rail on its sill. Outside, a snowy bank and dark snow-covered pine trees rush past, blurred by speed, in cold blue moonlight. A little snow blows in.
+
+CENTRE AND RIGHT: the back wall of the boiler inside the cab, black iron with rivets, a brass pipe frame, three round brass pressure gauges in a row with plain dials, one smaller gauge lower down, a red valve wheel and a long worn steel lever with a red handle at the right edge. Orange light from the open firebox comes from low on the right.
+
+ABOVE: the dark curved iron ceiling of the cab.
+
+There is no window frame in front of the camera and nothing between the camera and the empty space.
+
+LIGHT: warm orange fire from the lower right, cold blue moon from the window on the left, a soft fill so the middle of the picture is not black. The cab is slightly out of focus. 35mm anamorphic film.
+
+No people, no hands, no clothes. No readable numbers, no text, no logos, no bridge, no black bars.

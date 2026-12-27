@@ -1,0 +1,30 @@
+model: seedance_2_6  mode: video_edit  length: 6 s  size: 720p
+attached, in this order: video, image, image
+result: used
+
+---
+
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The first frame, the last frame, the camera path and its speed at every moment, the framing, the position and movement of every large thing, the train, the driver, where he stands, when he turns and where he looks, the cab, the gauges, the lever, the fire, the snow, and the colours and brightness of the picture. It is one continuous camera move from the first frame to the last. The camera is moving in every single frame. It never jumps and never holds still.
+
+[THE DRIVER]
+The driver is the man in the photograph @image2. The same face in every frame where we see it: the same eyes, eyebrows, nose, mouth, cheekbones, skin and short black beard, the same dark hair pulled straight back and tied. Take only his face and hair from @image2, never the room, the light or the black sweater. In the film he wears the heavy dark wool coat of @video1 with snow on it, lit by the fire and the moon. His skin is real skin with pores. His expression is the one in @video1: eyes wide, breath held, then his jaw sets.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. Riveted dark iron, copper pipes, brass gauges, frost, soot. The carriages are dark red with thin gold lining, black roofs with snow and warm lit windows with frames. The sides of the engine, the cab and the tender are plain dark iron with nothing written on them.
+@image1 is a photograph from the same film. Use it only for materials, never as a frame.
+
+[TIMING]
+0 to 2 seconds: we fly beside the train, past the carriages and the tender, and up to the cab window. 2 to 2.6: through the window into the cab, the driver in profile. 2.6 to 4.3: he turns his head and looks back, almost straight at us, then his jaw sets. 4.3 to 4.8: he turns to the front and throws the long lever, the firebox flares. 4.8 to 6: we leave the cab over its roof, sparks and fire shoot from the chimney, and we look back over the roof and the dark tender.
+
+[VISUAL STYLE]
+35mm anamorphic film at night, cold blue moonlight, warm light only from the train and its fire. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+The engine beating fast, wheels hammering, wind. Inside the cab the sound closes in: fire, rattling iron, one breath. Then the lever slams, the fire roars, the engine howls. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no outlines on the iron. No computer game look, no plastic, no wax skin. No second person, no second train. No letters, no numbers, no text, no logos, no black bars.

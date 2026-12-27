@@ -1,0 +1,16 @@
+[package]
+name = "crossing"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "24"
+glam = "0.29"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.4"
+rayon = "1"
+png = "0.17"
+
+[profile.release]
+opt-level = 3
+debug = false

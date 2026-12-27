@@ -1,0 +1,9 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image
+result: picture
+
+---
+
+Only the coat from this picture, with NOBODY wearing it: a wardrobe photo for a film. The same heavy dark charcoal-brown wool work coat, worn and soot-stained, frost on the shoulders, thick turned-up collar with a dark button, open at the neck over a plain dark charcoal wool shirt buttoned to the collar. It hangs on an invisible stand, seen straight from the front, shoulders level, from the collar to the chest, filling the frame, sleeves hanging down. Plain dark grey background, soft neutral light, sharp fabric detail.
+
+No person, no head, no neck, no hands, no mannequin, no gloves. No text, no badges, no logos.

@@ -1,0 +1,28 @@
+model: happy_wan_prime  mode: video_edit  length: 3 s  size: 480p
+attached, in this order: video, image, image
+result: used
+
+---
+
+[GOAL]
+Keep this man exactly as he is and put him INSIDE the cab of a steam train at night. He is the driver. He stands inside the cab, and we stand inside the cab with him.
+
+[KEEP, UNCHANGED]
+The man in the video: the same face, the same bone structure, dark brown eyes, eyebrows, nose, lips, short black beard and moustache, the same dark slicked-back hair tied behind his head, the same skin tone, the same age, the same head size and position in the frame. He must be recognisable to his own family. Do not beautify, do not slim, do not change his ethnicity, do not give him a hat.
+
+[PERFORMANCE]
+0 to 0.8 seconds: he looks straight past the camera, back along his train, exactly as in the video. 0.8 to 2.0 seconds: he sees it coming. His eyes widen a little and follow something large moving behind the camera, his breath stops. 2.0 seconds to the end: his jaw sets and his brow comes down, he has decided. Small, real, held back. No words.
+
+[CHANGE]
+The room becomes the inside of the cab of @image1, and it stays laid out exactly like that picture: the open side window on the left with snowy pine trees rushing past outside, the black iron wall with the round brass gauges and copper pipes behind him, the red wheel and the lever on the right, the iron ceiling above. All of it is behind him and slightly out of focus. There is nothing between him and the camera: no window frame, no ledge, no glass in front of him or around the edges of the picture.
+His sweater becomes the heavy worn dark wool coat of @image2 with the dark shirt under it, worn naturally on his shoulders. The small microphone on his chest is gone.
+A little soot on one cheek and his forehead, a light sweat on his skin, a few loose strands of his hair moving in the wind. His breath shows faintly in the cold.
+
+[LIGHT]
+Night, but his whole face is clearly lit and easy to see. Strong warm orange firelight from the lower right lights that side of his face and flickers. Cold blue moonlight from the window on the left lights the other side. A soft fill from the front keeps the middle of his face bright enough to read every feature. Both eyes are clear, with a small orange reflection in them.
+
+[STYLE]
+35mm anamorphic film, 50mm lens, shallow focus, fine grain, real skin texture and pores. The camera stays where it is, with the small fast shake of a train at full speed. A few snowflakes blow in from the window.
+
+[EXCLUSIONS]
+He is not outside and not looking in through a window. No other person. No hat, no goggles, no gloves, no hands. No microphone. No bridge. No text, no logos, no black bars. No cuts.

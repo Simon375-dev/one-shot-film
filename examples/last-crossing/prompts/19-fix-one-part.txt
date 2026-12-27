@@ -1,0 +1,7 @@
+model: happy_wan  mode: video_edit  length: 6 s  size: 480p
+attached, in this order: video
+result: used: takes the fake letters off the engine
+
+---
+
+Edit @video1. Change one thing only: the white letters on the side of the coal tender and on the side of the driver's cab are gone. Those panels are plain dark iron with rivets and a little frost, with nothing written or painted on them. Everything else stays exactly the same in every frame: the camera path and its speed, the framing, the train, the driver, his face, his hair and his coat, the cab, the gauges, the fire, the snow, the light, the colours and the sound. It is one continuous shot with no cut and no freeze.

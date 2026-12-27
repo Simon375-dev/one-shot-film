@@ -1,0 +1,15 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its train, snow, light, film stock and colour exactly.
+
+WHAT IS THERE: night, deep winter, a frozen instant in extreme slow motion. The camera is falling through the air among the wreckage of a giant riveted iron railway viaduct as it comes apart. A huge riveted girder with snow on its top edge turns past, very close, across the upper left. Around us twisted lattice beams, angle iron and shards of clear ice hang in the air, sharp and still. Beyond them, seen from below, the part of the viaduct that still stands runs away to the lower right, and high on it the red end of the last carriage and its row of warm lit windows is racing away from us.
+
+LIGHT: cold blue moonlight rakes the iron and shines through the ice. The only warm light is the train's windows, which also touch the beams under the deck, and its red tail lamp. Dark navy night sky with fine snow.
+
+Real weight and scale: rust, rivets, torn metal, frost, broken edges. Fine film grain, deep detailed blacks.
+
+No people. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

@@ -1,0 +1,47 @@
+This is the draft prompt of The Last Crossing, as it was used. Keep the sections and the way it names each picture; replace the story, the times and the things in it with yours.
+
+---
+
+[GOAL]
+One single unbroken shot, 30 seconds, no cuts. A night steam train races across a very high iron viaduct in deep winter while the viaduct collapses behind it. The last carriage hangs over the edge, the engine pulls it free, and the train stands safe in the snow. The audience must believe a crew filmed this for real.
+
+[REFERENCES]
+@video1 is only a line drawing of the film. Take its one continuous camera path, its speed at every moment, the lens, the screen direction, the length of the slow motion, and the position, size and timing of the train, the falling bridge and the driver from it. The drawn lines themselves never appear in the picture.
+The images are photographs from this film. Every frame must look like them: the same iron, rust, rivets, ice, snow, dark red carriages, warm windows, moonlight and film grain. They are for the look only: never hold on one of them, the camera is moving in every single frame.
+@image1 is the look at 1.5 seconds: the engine passing us on the viaduct.
+@image2 is the look at 7 seconds: slow motion inside the falling iron.
+@image3 is the look at 11.6 seconds: the train and the collapse right behind it.
+@image4 is the driver and the inside of the cab, 14.8 to 16.2 seconds.
+@image5 is the look at 17.2 seconds: the engine at full power.
+@image6 is the look at 22 seconds: the last carriage hanging over the edge. It is also the look of the whole film.
+@image7 is the look at 25.2 seconds: the wreck far below.
+@image8 is the last picture, 28.8 to 30 seconds.
+
+[CONTINUITY]
+One train: a black steam locomotive and dark red carriages with thin gold lining, black clerestory roofs with patchy snow, warm steady lit windows, one red tail lamp on the last carriage. One driver: the man of @image4, short black beard, dark hair slicked back and tied, heavy dark wool coat. He is inside the cab the whole time. One riveted iron viaduct. One moon.
+
+[THE SHOT, TIMED]
+0 to 2.5 seconds: we wait at the edge of the bridge. The headlamp comes straight at us, then the engine thunders past, close, in steam and snow.
+2.5 to 5.4: the lit carriages rush past us. Far behind them the bridge starts to go.
+5.4 to 6.3: the last carriage passes, the deck breaks up under us and the camera drops over the edge.
+6.3 to 7.8: extreme slow motion while the camera keeps gliding. Iron beams and shards of ice hang around us, one huge girder turns past close to the lens.
+7.8: time snaps back to full speed.
+7.8 to 12.4: we fly under and beside the viaduct, looking back. The train races above and the bridge pours down right behind its last carriage in a cloud of snow dust.
+12.4 to 14.5: we rise beside the engine and move into the cab.
+14.5 to 16.3: the driver turns and looks back, almost straight at us. Eyes wide, breath held, then his jaw sets.
+16.3 to 16.8: he turns to the front and throws the long lever open.
+16.8 to 17.7: the firebox flares, fire and embers burst from the chimney, the wheels spin and throw sparks. We pass over the cab roof beside them.
+17.7 to 20.4: we look back over the roofs as the train leaves the bridge. The collapse reaches the cliff.
+20.4 to 23.4: the last carriage drops, its rear end hangs over the gorge, the frame grinds on the rock in a fountain of sparks. At 21.6 it slips back a little. Then the engine wins and drags it up over the edge.
+23.4 to 24.5: a wall of snow dust covers us for half a second.
+24.5 to 26.3: it clears. We look straight down past two bent rails to the wreck, tiny on the broken ice, 95 metres below.
+26.3 to 30: we turn away from the edge and find the train standing in the snow, windows lit, tail lamp red. The camera slows and rests.
+
+[VISUAL STYLE]
+Full 16:9 picture, 35mm anamorphic film at night. Cold blue moonlight. The only warm light is the windows, the fire, the sparks and the lamp. Fast things smear, big things fall slowly and heavily. Rust, rivets, soot, frost, real snow, fine grain, deep detailed blacks.
+
+[AUDIO]
+The engine's beat and roar, wheels on the bridge, wind, iron groaning, snapping and falling with deep booms. In the slow motion the sound drops to a low hum and ticking ice. Steel screaming on rock with the hanging carriage. Then wind, silence, and steam hissing. No music, no dialogue, no narration.
+
+[EXCLUSIONS]
+No cuts, no fades. The window light never strobes. No explosion or fireball on the bridge. No second train, no second moon. The bridge ahead of the train never falls. The driver is never outside the cab. No drawn lines, no outlines. No cartoon look, no computer game look, no 3D animation look, no plastic, no toy look. No text, no logos, no black bars.

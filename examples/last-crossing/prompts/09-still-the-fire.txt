@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its snow, night light, film stock and colour. The third picture is the inside of this locomotive's cab.
+
+WHAT IS THERE: night, deep winter, on solid snowy ground. From just above and behind the cab we look forward along an old black steam locomotive at full power. Its cab roof, dusted with snow, is at the lower left; through the open side of the cab the firebox blazes orange over brass pipes, with the dark back of one driver barely visible. The long black riveted boiler with brass bands and domes runs away to the right, and from the chimney a violent column of fire, glowing embers and orange-lit smoke shoots up into the night, embers streaming back over us. Below, the driving wheels throw sparks. A single railway track runs ahead through the snow to a small dark tunnel mouth in a white hill at the far right. Snow-covered pine forest on the left.
+
+LIGHT: the fire lights the boiler, the snow and the nearest trees in strong orange that falls off fast; everything else stays in cold blue moonlight. Real weight, soot, oil, worn black paint, rivets. Speed blur on the near edges, embers as fine streaks. Fine film grain.
+
+The engine is black iron, not gold. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

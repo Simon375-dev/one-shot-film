@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its train, paint, snow, light, film stock and colour exactly.
+
+WHAT IS THERE: night, deep winter. We stand low on the edge of a very high iron railway viaduct, just beside the track, as an old black steam locomotive thunders past us from the left background to the right foreground, so close that the black boiler and cylinder fill the right side, smeared by speed. White steam rushes out low along its side and a tall plume rises from the chimney. Behind the cab a line of dark red carriages with warm lit windows runs back to the left along the viaduct. Snow and ice on the riveted iron railing, frosted sleepers. On the left the gorge drops away into the dark, dark cliff walls with snowy ledges, pines on the far rim, and the full moon behind thin cloud at the top left.
+
+LIGHT: cold blue moonlight, warm light only from the cab's fire and the carriage windows. Real weight, soot, rivets, frost. Snowflakes streak past. Fine film grain, deep detailed blacks.
+
+No collapse in this frame. No people visible. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

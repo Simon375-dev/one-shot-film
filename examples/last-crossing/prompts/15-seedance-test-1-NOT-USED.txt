@@ -1,0 +1,27 @@
+model: seedance_2_6  mode: omni_reference  length: 6 s  size: 720p
+attached, in this order: video, image, image, image
+result: failed: straight from the line drawing, held the slow motion too long and hid a cut
+
+---
+
+[GOAL]
+One unbroken 6 second shot from a real feature film, photographed at night in deep winter. A giant riveted iron railway viaduct collapses behind a racing steam train.
+
+[REFERENCES]
+@video1 is only a line drawing of the shot. Take the camera path, the timing and the position of things from it. The drawn lines themselves never appear in the picture.
+@image1 is a photograph from this film, at 1 second. @image2 is a photograph from this film, at 5 seconds. @image3 is another photograph from the same film. Every frame must look like these photographs: the same iron, rust, rivets, ice, dark red carriages, warm windows, moonlight and film grain.
+
+[TIMED SHOT]
+0 to 1.5 seconds: extreme slow motion. The camera glides through the air among the breaking bridge. Iron beams and shards of clear ice hang around us, and one huge riveted girder with snow on its edge turns past, close to the lens. High above, the last carriage and its red tail lamp race away from us.
+1.5 seconds: time snaps back to full speed.
+1.5 to 3.3: we fall under the viaduct and swing round beneath it, looking back. Its iron legs rush past, smeared by speed. The moon comes into view.
+3.3 to 6: we fly beside the viaduct, looking back along it. The train with its lit windows races along the top towards us, and right behind its last carriage the bridge folds and pours down into the gorge in a huge boiling cloud of moonlit snow dust.
+
+[VISUAL STYLE]
+35mm anamorphic film, cold blue moonlight, warm light only from the train. Heavy iron falls heavily. Rust, frost, torn metal, natural motion blur, fine grain, deep detailed blacks.
+
+[AUDIO]
+Slow motion: a low hum, ticking ice, one long iron groan. Then full sound at once: the train roaring overhead, iron snapping, deep booms from the gorge, wind. No music, no voices.
+
+[EXCLUSIONS]
+No cuts. No computer game look, no 3D render look, no plastic, no smooth grey beams, no toy train. No fire, no explosion. No second train, no second moon. No people, no text, no logos, no black bars.

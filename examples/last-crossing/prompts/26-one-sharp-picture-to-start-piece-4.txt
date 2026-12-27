@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: for the next test
+
+---
+
+The first picture is a soft, low quality frame from a feature film. Make the sharp original of exactly this frame: the same camera, the same lens, the same framing, every large thing at exactly the same place and size, the same light and the same colours. Photographed for real on 35mm film at night.
+
+We look back over the roofs of a night train at speed. Real dark red wooden carriages with thin gold lining, black clerestory roofs with patchy wind-blown snow, rivets, soot, warm lit windows with frames and a few dark shapes of passengers behind the glass. The track, the wooden sleepers and the snow lit gold by the windows. Pine trees heavy with snow on the right. Behind the train the dark gorge and cold blue moonlight. Everything has real weight and real fine detail: wood, iron, glass, ice, snow grains.
+
+The second picture is a photograph from the same film. Use it only for the materials and the light.
+
+The near part of the train is sharp, only a little motion blur at the edges. Fine film grain, deep blacks. No text, no letters, no logos, no outlines, no computer game look, no plastic.

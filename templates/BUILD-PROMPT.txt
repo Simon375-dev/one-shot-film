@@ -1,0 +1,11 @@
+Build this film in Rust, exactly as SHOT.md describes it. It is the rehearsal for an AI film: a video model will copy its camera, its timing and its positions, and paint everything else.
+
+- One program. It simulates what falls or breaks, renders every frame and writes out/guide.mp4 through ffmpeg: 1920x1080, 24 a second, <FRAMES> frames.
+- Use the graphics card through the wgpu crate. No game engine, no Blender.
+- Every number a director would change sits in one file with a comment: sizes, times, speeds, the camera path, the lights.
+- Simple shapes, but the right sizes and real weight. Anything that breaks is made of separate pieces with mass, and falls because something under it gave way.
+- The light, the <snow / smoke / water / dust> and the shadows are in the picture and moving.
+- One unbroken camera. No jump in speed or direction. Print its top speed and its smallest distance to anything solid, and keep it from going through things.
+- Give me a command that renders one single frame, so you can look at your own work.
+
+Then work in passes: render the film, make a sheet with one frame per second, look at it, score light, weight, camera and readability out of 10, fix the worst thing, render again. Stop when nothing is under 8. Keep notes on what you changed.

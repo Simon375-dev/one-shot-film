@@ -1,0 +1,27 @@
+model: seedance_2_6  mode: video_edit  length: 6 s  size: 720p
+attached, in this order: video, image
+result: not used: "no people" in the exclusions also emptied the carriage windows
+
+---
+
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The first frame, the last frame, the camera path and its speed at every moment, the framing, the position and movement of every large thing, the roofs of the train, the cliff, the hanging last carriage, the sparks, the falling bridge, the snow cloud, and the colours and brightness of the picture. It is one continuous camera move from the first frame to the last. The camera is moving in every single frame. It never jumps and never holds still.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. The carriages are dark red with thin gold lining, black roofs with patchy snow and warm lit windows with frames, one red tail lamp on the last one. The last carriage is a heavy real carriage with iron wheels and an iron frame that scrapes on rock. The cliff is dark rock with snow and ice. Sparks are thin, bright and real. Iron beams are straight, heavy and riveted.
+@image1 is a photograph from the same film. Use it only for materials, never as a frame.
+
+[TIMING]
+0 to 2.4 seconds: we look back over the roofs as the train leaves the bridge and the collapse reaches the cliff. 2.4 to 5.4: the last carriage drops over the edge and hangs with its rear end above the gorge, its frame grinding on the rock in a fountain of sparks. At 3.6 it slips back a little, then the engine wins and drags it up over the edge. 5.4 to 6: a wall of white snow dust rolls over us.
+
+[VISUAL STYLE]
+35mm anamorphic film at night, cold blue moonlight, warm light only from the windows, the sparks and the tail lamp. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+The engine pulling hard, the last of the bridge falling with deep booms, then steel screaming on rock, couplings straining, one hard jerk, the carriage slamming back onto the ground, and a rush of wind and snow. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no squiggles, no outlines on the iron. No computer game look, no plastic. No explosion. No second train, no second moon. No people, no letters, no numbers, no text, no logos, no black bars.

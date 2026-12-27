@@ -1,0 +1,13 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image, image
+result: picture
+
+---
+
+Photograph the first picture for real. It is a simple 3D rehearsal of a film shot: keep its camera, lens, framing and the position and size of everything in it. The second picture is another frame of the same film: match its train, paint, snow, light, film stock and colour exactly.
+
+WHAT IS THERE: night, deep winter, complete calm after the danger. The old steam train stands still on a single track in deep fresh snow, on solid ground. The last dark red carriage is nearest to us, seen from behind and the side: thin gold lining, black clerestory roof with patchy snow, warm lit windows with passengers as dark silhouettes, a closed dark end door, one red tail lamp glowing on the left end. Its lower edge and frame are scraped to bare metal and still steaming faintly. The other carriages run away to the right towards the black locomotive and a small dark tunnel mouth in a white hill. Steam drifts between the carriages. Tall snow-covered pines behind on the left, dark navy sky, a few slow snowflakes.
+
+LIGHT: cold blue moonlight. The windows throw soft warm rectangles on the snow, the lamp a small red glow on the rails and sleepers. Quiet, relieved, beautiful. Real textures: worn paint, frost, soot. Fine film grain, deep detailed blacks.
+
+No people outside. No toy look, no plastic, no CGI sheen, no text, no numbers, no logos, no black bars.

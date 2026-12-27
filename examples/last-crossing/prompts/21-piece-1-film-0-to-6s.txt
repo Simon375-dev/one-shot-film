@@ -1,0 +1,27 @@
+model: seedance_2_6  mode: video_edit  length: 6 s  size: 720p
+attached, in this order: video, image
+result: used
+
+---
+
+[GOAL]
+@video1 is a rough, low quality copy of one 6 second shot from a real feature film. Make the finished shot from it: the same shot, frame for frame, photographed for real with a cinema camera.
+
+[KEEP EXACTLY FROM @video1]
+The first frame, the last frame, the camera path and its speed at every moment, the framing, the position and movement of every large thing, the headlamp, the engine, the carriages, the breaking bridge, the snow, the moon, and the colours and brightness of the picture. It is one continuous camera move from the first frame to the last. The camera is moving in every single frame. It never jumps and never holds still.
+
+[IMPROVE]
+Everything that is soft, smeared by low quality or unclear becomes sharp, solid and real. The engine is a heavy black steam locomotive with rivets, pipes, soot, frost and turning wheels with rods. Iron beams are straight, heavy and riveted, with rust and frost. The carriages are dark red with thin gold lining, black roofs with snow and warm lit windows with frames, one red tail lamp on the last one. The sides of the engine and the carriages are plain, with nothing written on them. Steam and snow are thick, soft and lit by the lamp and the moon.
+@image1 is a photograph from the same film. Use it only for materials, never as a frame.
+
+[TIMING]
+0 to 2 seconds: we wait on the bridge while the headlamp comes straight at us. 2 to 3: the engine thunders past close to the lens in steam and snow. 3 to 5.2: the lit carriages rush past, and far behind them the bridge starts to go. 5.2 to 6: the last carriage passes, the deck breaks up under us and we drop over the edge into the falling iron, everything smeared by speed.
+
+[VISUAL STYLE]
+35mm anamorphic film at night, cold blue moonlight, warm light only from the train. Natural motion blur on fast things, fine grain, deep detailed blacks.
+
+[AUDIO]
+Wind and a distant engine beat that grows, a long steam whistle, then the engine roaring past very close, wheels hammering on the rails, carriage after carriage, iron groaning and snapping behind them. No music, no voices.
+
+[EXCLUSIONS]
+No cut, no hidden cut, no dissolve, no jump, no freeze. No drawn lines, no squiggles, no outlines on the iron. No computer game look, no plastic. No fire, no explosion. No second train, no second moon. No people, no letters, no numbers, no text, no logos, no black bars.

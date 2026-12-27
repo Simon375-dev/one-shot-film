@@ -1,0 +1,15 @@
+model: gpt_image_2_6_flare  mode: -  length: - s  size: 2k
+attached, in this order: image
+result: picture, the look of the whole film
+
+---
+
+Photograph this exact frame for real. The attached picture is a simple 3D rehearsal of a film shot. Keep its camera, lens, framing, tilt, and the position and size of everything in it. Replace every surface with the real thing, as a live-action movie still shot on 35mm anamorphic film at night.
+
+WHAT IS THERE: high above a gorge, we look down at the last carriage of an old steam train. It has slid back over a broken snowy cliff edge and hangs there, tilted, its rear end on the left out over the drop. Dark red painted wood and steel, thin gold lining, a black clerestory roof with patchy snow, eight warm lit windows, a few passengers as dark silhouettes inside, one red tail lamp glowing at the rear left corner. Under its belly the steel frame grinds on the rock lip at the right and throws a dense fountain of orange sparks. Two bent steel rails stick out into the air below it. The cliff is raw dark rock with torn snow and icicles, freshly broken. Far below, 95 metres down, the frozen river: cracked blue-white ice, dark water in the cracks, soft with distance and blowing snow. It must feel dangerously deep.
+
+LIGHT: deep winter night. Cold blue moonlight from the upper left. The only warm light is the windows and the sparks, which light the rock and the snow near them; the tail lamp gives a red glow on the end of the carriage.
+
+Real weight, real scale: worn paint, soot, rivets, frost on the metal, wood grain, snow dust in the air, sparks as fine streaks with motion blur. Fine film grain, deep detailed blacks, natural colour.
+
+No toy look, no plastic, no CGI sheen, no round white balls. No text, no numbers, no logos, no railway markings, no black bars.
